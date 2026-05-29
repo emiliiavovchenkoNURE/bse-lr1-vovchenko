@@ -13,3 +13,7 @@
 - IDE: Visual Studio Code
 - VCS: Git + GitHub
 - AI-асистент: Codeium / GitHub Copilot
+
+## Стан виконання
+
+- [x] Налаштовано базове середовище та Git.
